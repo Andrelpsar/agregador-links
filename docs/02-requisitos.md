@@ -142,12 +142,12 @@ As estimativas são provisórias e serão ajustadas depois do Sprint 0.
 | ID   | Tarefa                                                | Tipo     |
 | ---- | ----------------------------------------------------- | -------- |
 | T-01 | Criar estrutura multi-módulo Maven                    | Infra    |
-| T-02 | Configurar PostgreSQL com Docker Compose              | Infra/BD |
-| T-03 | Configurar Flyway e schema v1                         | BD       |
+| T-02 | Configurar PostgreSQL com Docker Compose              | Infra    |
+| T-03 | Configurar Flyway e schema v1                         | Banco    |
 | T-04 | Criar esqueleto Spring Boot com health check          | Backend  |
 | T-05 | Criar esqueleto Next.js com ESLint e Prettier         | Frontend |
 | T-06 | Criar workflow inicial do GitHub Actions              | CI       |
-| T-07 | Criar ER e diagrama de classes UML v1                 | BD/POO   |
+| T-07 | Criar ER e diagrama de classes UML v1                 | Arqui.   |
 | T-08 | Registrar ADR-002 da arquitetura modular              | Docs     |
 | T-09 | Criar templates de issue e pull request               | Docs     |
 | T-10 | Configurar branch protection após o primeiro workflow | Infra    |

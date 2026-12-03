@@ -2,7 +2,7 @@
 
 ## Problema
 
-Necessidade de um local para agregar links a serem compartilhados de um vez só, como em bios de redes sociais.
+Necessidade de um local para agregar links a serem compartilhados de uma vez só, como em bios de redes sociais.
 
 ## Solução
 
