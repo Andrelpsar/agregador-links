@@ -2,16 +2,8 @@
 
 Este diretório reúne os artefatos de planejamento, arquitetura, banco, BDD, qualidade e gestão ágil do projeto.
 
-## Documentos previstos
+## Índice
 
-- Visão do produto
-- Requisitos
-- Arquitetura
-- Modelo de dados
-- BDD
-- Qualidade
-- Gestão ágil
-- Deploy
-- ADRs
-
-Os documentos serão adicionados durante a Fase 0.
+- [Visão do produto](01-visao-produto.md)
+- [Requisitos e backlog](02-requisitos.md)
+- [ADRs](adr/)
